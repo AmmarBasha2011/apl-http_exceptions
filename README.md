@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة http_exceptions للغة APL
 
 مكتبة http_exceptions للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `http_exceptions`.
